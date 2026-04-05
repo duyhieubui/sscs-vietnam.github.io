@@ -6,6 +6,13 @@
   url: "/sscs-vn/"
   side: left
 
+- title: Đăng ký thành viên
+  url: "/become-member/"
+  side: left
+
+- title: Quyền lợi
+  url: "/benefits/"
+  side: left
 
 - title: Tin tức
   url: "/blog/"

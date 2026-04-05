@@ -16,9 +16,9 @@
 /* Basics
 ------------------------------------------------------------------- */
 
-$text-color         : #111;
+$text-color         : #404040;
 $body-font-color    : $text-color;
-$body-bg            : #fdfdfd;
+$body-bg            : #F2F2F2;
 
 
 
@@ -26,12 +26,13 @@ $body-bg            : #fdfdfd;
    https://color.adobe.com/de/Flat-Design-Colors-v2-color-theme-4341903/
 ------------------------------------------------------------------- */
 
-$ci-1               : #334D5C; // dark turquoise
-$ci-2               : #45B29D; // turquoise
-$ci-3               : #EFC94C; // yellow
-$ci-4               : #E27A3F; // orange
-$ci-5               : #DF4949; // red
-$ci-6               : #A1D044; // green
+$ci-1               : #8B1A24; // IEEE SSCS Deep Maroon
+$ci-2               : #000000; // SSCS Black
+$ci-3               : #FFFFFF; // Pure White
+$ci-4               : #808080; // Medium Grey Accent
+$ci-5               : #C00000; // Action/Highlight Red
+$ci-6               : #2A4E6C; // IEEE SSCS Special Muted Blue
+$ci-7               : #FFD700; // Accent Yellow
 
 
 
@@ -39,10 +40,10 @@ $ci-6               : #A1D044; // green
 ------------------------------------------------------------------- */
 
 $primary-color      : $ci-1;
-$secondary-color    : $ci-6;
+$secondary-color    : $ci-4;
 $alert-color        : $ci-5;
 $success-color      : $ci-6;
-$warning-color      : $ci-4;
+$warning-color      : $ci-7;
 $info-color         : $ci-1;
 
 
@@ -72,22 +73,22 @@ $grey-16            : #0B0B0B;
 /* Topbar-Navigation
 ------------------------------------------------------------------- */
 
-$topbar-bg-color    : $body-bg;
+$topbar-bg-color    : $ci-2;
 $topbar-bg          : $topbar-bg-color;
 
 
 $topbar-dropdown-toggle-color: $ci-1;
 
-$topbar-link-color  : #000;
-$topbar-link-color-hover: #000;
-$topbar-link-color-active: #000;
-$topbar-link-color-active-hover: #000;
+$topbar-link-color  : #FFF;
+$topbar-link-color-hover: #FFF;
+$topbar-link-color-active: #FFF;
+$topbar-link-color-active-hover: #FFF;
 
 $topbar-dropdown-label-color: $ci-2;
 $topbar-dropdown-link-bg-hover: $ci-6;
 
-$topbar-link-bg-active: $ci-6; // Active Navigation Link
-$topbar-link-bg-hover: $ci-6;
+$topbar-link-bg-active: $ci-1; // Active Navigation Link
+$topbar-link-bg-hover: $ci-1;
 $topbar-link-bg-active-hover: $ci-2;
 
 
@@ -107,9 +108,9 @@ $topbar-menu-icon-color-toggled: $ci-6;
 /* Footer
 ------------------------------------------------------------------- */
 
-$footer-bg          : $grey-8;
+$footer-bg          : $ci-6;
 $footer-color       : #fff;
-$footer-link-color  : $ci-6;
+$footer-link-color  : #009999;
 
 
 $subfooter-bg       : $grey-13;
